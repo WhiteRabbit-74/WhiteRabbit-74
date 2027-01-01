@@ -29,7 +29,7 @@ CUSTOMIZATION:
 
 <div align="center">
 
-# Hey there, I'm WhiteRabbit-74 🐇
+# Hey there, I'm WhiteRabbit 🐇
 
 ### `Curious Mind. Creative Developer. Digital Explorer.`
 
@@ -72,7 +72,7 @@ CUSTOMIZATION:
 
 ### Hello, World! 🐇
 
-I'm **WhiteRabbit-74**, a curious mind passionate about technology, creativity, and continuous learning.
+I'm **WhiteRabbit**, a curious mind passionate about technology, creativity, and continuous learning.
 
 I enjoy exploring new technologies, experimenting with ideas, and building projects that turn imagination into something tangible.
 
@@ -285,13 +285,13 @@ After creating the workflow:
 
 <br/><br/>
 
-<a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME">
+<a href="https://www.tiktok.com/">
   <img src="https://img.shields.io/badge/TikTok-8F3D4A?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
 </a>
-<a href="https://www.youtube.com/@YOUR-YOUTUBE-CHANNEL">
+<a href="https://www.youtube.com/">
   <img src="https://img.shields.io/badge/YouTube-C65D6B?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="mailto:@example.com">
   <img src="https://img.shields.io/badge/Email-E8A0A8?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
 </a>
 
